@@ -4,7 +4,7 @@ Thank you for taking the time to read how to contribute to our project! This is 
 
 You can start contributing our project in several ways: improve docs, report bug, request feature, writing code, and so on.
 
-Depending on the project you want to contribute, it might have additional guidelines you should follow at that repository. Please also check the guideline per repository.
+Depending on the project you want to contribute, it might have additional guidelines you should follow for that repository.
 
 > :information_source: Would you the first time to contribute OSS? [Open Source Guides](https://opensource.guide/how-to-contribute/) might help you.
 
@@ -14,7 +14,7 @@ We follow [Contributor Covenant Code of Conduct][code-of-conduct] in the all of 
 
 ## Our position
 
-For simplicity and long-maintainabillity of the ecosystem, Marp team is focusing just to the experience of slide authoring.
+For simplicity and long-maintainability of the ecosystem, Marp team is focusing just to the experience of slide authoring.
 
 Team members should avoid to bring [scope creep] and bloated project scope in the ecosystem. If not, the ecosystem would end up burning out, just like a [former Marp app](https://github.com/yhatt/marp).
 
@@ -81,9 +81,9 @@ You can submit pull request if you have fixed or added useful something to our p
 
 ### Before adding new feature
 
-_Marp team is not proactive for enhanceing our syntax_, because the custom Markdown flavor may make user's confusions and protests whose are familiar with exist Markdown/CommonMark syntax.
+_Marp team is not proactive for enhancing our syntax_, because the custom Markdown flavor may make user's confusions and protests whose are familiar with exist Markdown/CommonMark syntax.
 
-We are always suggesting **"Use or create the third-party [plugin](https://marpit.marp.app/usage?id=extend-marpit-by-plugins) if you want"** rather than adding new syntax. For implementing new syntax and new feature to offical tools, we require able to confirm a worth through a created third-party plugin and many real-world presentations using it. We will consider integrating the plugin as built-in feature if the most of Marp community shows that using the plugin is valuable.
+We are always suggesting **"Use or create the third-party [plugin](https://marpit.marp.app/usage?id=extend-marpit-by-plugins) if you want"** rather than adding new syntax. For implementing new syntax and new feature to official tools, we require able to confirm a worth through a created third-party plugin and many real-world presentations using it. We will consider integrating the plugin as built-in feature if the most of Marp community shows that using the plugin is valuable.
 
 ### [Good first issues](https://github.com/search?q=org%3Amarp-team+is%3Aopen+label%3A%22good+first+issue%22)
 
